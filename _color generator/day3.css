@@ -1,0 +1,10 @@
+h1 {
+    color:aquamarine;
+}
+
+#display {
+    width: 100px;
+    height: 100px;
+
+    border:solid;
+}
