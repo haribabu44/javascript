@@ -1,0 +1,19 @@
+body {
+    background-color:white;
+    text-align: center;
+    
+}
+
+h1 {
+    color:black;
+}
+
+p {
+    font-size: 20px;
+}
+
+button {
+    background-color: aqua;
+    color: aliceblue;
+    padding: 10px 20px;
+}
